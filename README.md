@@ -72,7 +72,7 @@ The remaining rows were split into 1,003,355 sales lines and 17,915 cancellation
  
 - The 500-item cut-off is a judgement call, and I have not yet tested other cut-offs.
 - Order size is measured before cancellations, so some large first orders may later have been cancelled.
-- The pattern by month covers less than two years and was not formally tested, so it may not repeat every year.
+- The differences between months are unlikely to be chance (p < 0.001), but December 2010 is based on only 76 customers, and the data covers about two years, so the pattern may not repeat every year.
 - Revenue at risk is what drifting customers spent in the last 12 months. It is not a forecast of what will be lost.
 - A few large customers can noticeably change the revenue at risk figure.
  

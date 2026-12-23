@@ -100,3 +100,11 @@ To run it, download the dataset, save it as `data/online_retail_II.xlsx`, and ru
 - Cohort retention and RFM (recency, frequency, monetary value) analysis in SQL
 - Test other cut-offs for a large first order
 - A one-page memo for a Head of Marketing
+
+## Use of AI
+
+I used Claude (Anthropic) to help formulate some of the questions, explain new concepts, and draft this README. I ran every step myself, checked that the results matched across Python, Excel and Tableau, and built the workbook and dashboard.
+
+## Author
+
+Harneet Kaur Matharoo
